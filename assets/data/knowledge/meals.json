@@ -1,0 +1,9 @@
+{
+  "catalogId": "smarthealth-meals",
+  "schemaVersion": 1,
+  "catalogVersion": "0.1.0",
+  "status": "research_draft",
+  "updatedAt": "2026-11-01",
+  "nutritionDataPolicy": "Do not invent nutrient values. Store ingredient quantities and preparation yield with a traceable food-composition source. Keep allergens explicit. Have recipes and nutrition guidance reviewed by a qualified nutrition professional before app use.",
+  "meals": []
+}

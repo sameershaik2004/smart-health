@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "615948481439",
+    "project_id": "smarthealth-30d56",
+    "storage_bucket": "smarthealth-30d56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615948481439:android:6168513bc00470953ec3aa",
+        "android_client_info": {
+          "package_name": "com.example.smart_health"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "615948481439-dc676vufo61kka1el8phf6jbt8mpqs77.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smart_health",
+            "certificate_hash": "ae36cc32f227c8937980d5f94c6d4dab43fb44e5"
+          }
+        },
+        {
+          "client_id": "615948481439-jivpqc75clmm1k5269dod67su6jsl2fv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPIQ0pPftiFODoSMhKhKlock8uOqnPByQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "615948481439-jivpqc75clmm1k5269dod67su6jsl2fv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "615948481439-k8fj2omf855h2826nfbg02anugrl9sor.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.smartHealth"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

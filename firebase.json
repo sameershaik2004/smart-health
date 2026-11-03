@@ -1,0 +1,22 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "smarthealth-30d56",
+          "appId": "1:615948481439:android:6168513bc00470953ec3aa",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "smarthealth-30d56",
+          "configurations": {
+            "android": "1:615948481439:android:6168513bc00470953ec3aa",
+            "ios": "1:615948481439:ios:e0947cc030840dce3ec3aa"
+          }
+        }
+      }
+    }
+  }
+}

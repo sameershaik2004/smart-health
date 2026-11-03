@@ -1,0 +1,75 @@
+{
+  "catalogId": "smarthealth-exercises",
+  "schemaVersion": 1,
+  "catalogVersion": "0.1.0",
+  "status": "research_draft",
+  "updatedAt": "2026-11-01",
+  "exercises": [
+    {
+      "id": "machine_chest_press_seated",
+      "name": "Seated machine chest press",
+      "movementPattern": "horizontal_push",
+      "primaryMuscleGroups": ["chest"],
+      "equipmentIds": ["chest_press_selectorized"],
+      "difficulty": "unspecified",
+      "instructions": [],
+      "coachingCues": [],
+      "commonErrors": [],
+      "regressions": [],
+      "progressions": [],
+      "safetyNotes": [],
+      "sources": [],
+      "review": {
+        "status": "needs_review",
+        "reviewerRole": null,
+        "reviewerName": null,
+        "reviewedAt": null,
+        "notes": "Catalogue record only. Add source-backed instructions and qualified review before app use."
+      }
+    },
+    {
+      "id": "lat_pulldown_wide_or_comfortable_grip",
+      "name": "Lat pull-down",
+      "movementPattern": "vertical_pull",
+      "primaryMuscleGroups": ["back"],
+      "equipmentIds": ["lat_pulldown"],
+      "difficulty": "unspecified",
+      "instructions": [],
+      "coachingCues": [],
+      "commonErrors": [],
+      "regressions": [],
+      "progressions": [],
+      "safetyNotes": [],
+      "sources": [],
+      "review": {
+        "status": "needs_review",
+        "reviewerRole": null,
+        "reviewerName": null,
+        "reviewedAt": null,
+        "notes": "Catalogue record only. Add source-backed instructions and qualified review before app use."
+      }
+    },
+    {
+      "id": "leg_press_machine",
+      "name": "Leg press",
+      "movementPattern": "knee_dominant_lower_body",
+      "primaryMuscleGroups": ["legs"],
+      "equipmentIds": ["leg_press"],
+      "difficulty": "unspecified",
+      "instructions": [],
+      "coachingCues": [],
+      "commonErrors": [],
+      "regressions": [],
+      "progressions": [],
+      "safetyNotes": [],
+      "sources": [],
+      "review": {
+        "status": "needs_review",
+        "reviewerRole": null,
+        "reviewerName": null,
+        "reviewedAt": null,
+        "notes": "Catalogue record only. Add source-backed instructions and qualified review before app use."
+      }
+    }
+  ]
+}
