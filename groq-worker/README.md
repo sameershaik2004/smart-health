@@ -6,20 +6,23 @@ This Cloudflare Worker keeps the Groq API key out of Android and keeps AI reques
 
 1. Create a Cloudflare account and stay on the Free plan.
 2. Install Node.js and Wrangler (`npm install --global wrangler`), then sign in with `npx wrangler login`.
-3. Set `ALLOWED_ORIGIN` to the HTTPS origin where the app is served if applicable. Native Android has no browser origin; Firebase ID-token verification is the actual authentication check.
+3. From a terminal in the `groq-worker` folder, deploy the Worker code:
+
+   ```powershell
+   npx wrangler deploy
+   ```
+
+   Copy the Worker URL from the output. Until the key is added, requests safely receive a configuration error.
+
 4. Add the Groq key as a Worker secret. Enter it only when prompted in your terminal; never add it to Flutter, this file, chat, or source control:
 
    ```powershell
    npx wrangler secret put GROQ_API_KEY
    ```
 
-5. Deploy the Worker:
+   `wrangler secret put` creates and deploys an updated Worker version.
 
-   ```powershell
-   npx wrangler deploy
-   ```
-
-6. Build the Android app with the URL printed by Wrangler:
+5. Build the Android app with the Worker URL printed by Wrangler:
 
    ```powershell
    flutter build apk --dart-define=USE_LOCAL_WORKOUT_PREVIEW=false --dart-define=GROQ_WORKER_URL=https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev
